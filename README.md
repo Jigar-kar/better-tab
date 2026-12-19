@@ -2,7 +2,20 @@
 
 <h1 align="center">BetterTab</h1>
 
-<p align="center"><b>A new tab that feels like a quiet place, not another to-do list.</b></p>
+## Vista dashboard
+
+Download this branch with **Code → Download ZIP** and extract it to a permanent folder. In desktop Chrome, open `chrome://extensions`, enable **Developer mode**, and click **Load unpacked**.
+
+- Choose the **vista** subfolder for the standalone dashboard. It requests no extension permissions.
+- Choose the **repository root** for both layouts and BetterTab's existing permissions. Vista opens first. Click **Classic** for the original layout or the dashboard icon beside the mode switch to return. Chrome remembers the layout on this device.
+
+Open a new tab and choose **Keep it** if prompted. Select a calendar day to see its tasks. Type a task and press Enter. A dot marks days with tasks. The quick note stays the same across days. **Wallpaper** cycles through four colors.
+
+Vista saves your note, tasks and wallpaper in local browser storage. They are separate from Classic notes and from other installations. Google receives searches you submit.
+
+## Original BetterTab documentation
+
+The upstream downloads and updates below refer to the original project. To keep Vista, use this fork's source files for installation and updates.
 
 <p align="center">
   <a href="https://github.com/rahul-codes-insta/better-tab/releases/latest"><img src="https://img.shields.io/github/v/release/rahul-codes-insta/better-tab?label=release&color=7a86ff" alt="Latest release"></a>

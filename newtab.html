@@ -32,6 +32,11 @@
 
   <header class="topbar">
     <nav class="profiles" id="profiles" aria-label="Mode"></nav>
+    <button class="round-btn" id="openVista" title="Switch to Vista dashboard" aria-label="Switch to Vista dashboard">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <rect x="2" y="2" width="16" height="16" rx="4"/><path d="M2 8h16M9 8v10"/>
+      </svg>
+    </button>
     <button class="round-btn" id="widgetsBtn" title="Show widgets" aria-label="Show widgets" aria-pressed="true">
       <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></g></svg>
     </button>
@@ -198,6 +203,7 @@
     <iframe id="engineFrame" title="3D Wallpaper Engine"></iframe>
   </div>
 
+  <script src="js/open-vista.js"></script>
   <script type="module" src="js/app.js"></script>
 </body>
 </html>

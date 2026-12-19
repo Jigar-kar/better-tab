@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>New Tab</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+  <header>
+    <strong>◒ &nbsp; Vista</strong><button id="classic" hidden>Classic</button
+    ><button id="theme">◐ &nbsp; Wallpaper</button>
+  </header>
+  <main>
+    <div id="date"></div>
+    <time></time>
+    <form action="https://www.google.com/search" class="glass" id="search">
+      <svg
+        width="22"
+        height="22"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+      >
+        <circle cx="9" cy="9" r="6.5" />
+        <path d="M14 14l6 6" />
+      </svg>
+      <input
+        type="search"
+        name="q"
+        required
+        aria-label="Search Google"
+        placeholder="Search Google"
+      /><button aria-label="Search">→</button>
+    </form>
+    <div id="widgets">
+      <section class="glass">
+        <h2><i>✓</i> Tasks <small id="progress"></small></h2>
+        <form id="add">
+          <input
+            required
+            maxlength="200"
+            placeholder="Add a task"
+            aria-label="New task"
+          /><button aria-label="Add task">+</button>
+        </form>
+        <div id="list"></div>
+      </section>
+      <section class="glass">
+        <h2><i>✎</i> Quick note <small id="status"></small></h2>
+        <textarea
+          maxlength="50000"
+          aria-label="Quick note"
+          placeholder="Write something…"
+        ></textarea>
+      </section>
+      <section class="glass">
+        <h2>
+          <span id="month"></span><button id="today">Today</button
+          ><button id="prev" aria-label="Previous month">‹</button
+          ><button id="next" aria-label="Next month">›</button>
+        </h2>
+        <div id="grid"></div>
+      </section>
+    </div>
+  </main>
+  <nav class="glass" aria-label="App dock">
+    <a href="https://mail.google.com" title="Gmail"
+      ><svg viewBox="0 0 48 48">
+        <path fill="none" stroke="#4285f4" stroke-width="6" d="M9 37V14" />
+        <path stroke="#34a853" stroke-width="6" d="M39 37V14" />
+        <path
+          fill="none"
+          stroke="#ea4335"
+          stroke-linejoin="round"
+          stroke-width="6"
+          d="M7 13L24 26 41 13"
+        /></svg
+    ></a>
+    <a href="https://drive.google.com" title="Google Drive"
+      ><svg viewBox="0 0 48 48">
+        <path fill="#0ba765" d="M18 6h12L12 38 6 28Z" />
+        <path fill="#ffbd00" d="M18 6h12l13 22H31Z" />
+        <path fill="#3882f6" d="M18 28h25l-6 10H12Z" /></svg
+    ></a>
+    <a href="https://www.youtube.com" title="YouTube"
+      ><svg viewBox="0 0 48 48">
+        <rect x="5" y="11" width="38" height="26" rx="8" fill="red" />
+        <path fill="white" d="M20 17l12 7-12 7Z" /></svg
+    ></a>
+    <a
+      href="https://open.spotify.com"
+      title="Spotify"
+      style="background: #151515"
+      ><svg viewBox="0 0 48 48">
+        <circle fill="#1ed760" cx="24" cy="24" r="19" />
+        <path
+          fill="none"
+          stroke="black"
+          stroke-width="3"
+          stroke-linecap="round"
+          d="M12 18Q25 14 37 20M14 24Q25 21 35 26M16 30Q25 28 33 32"
+        /></svg
+    ></a>
+    <b></b>
+    <button title="Tasks" id="tasks">✓</button
+    ><button title="Quick note" id="notes"></button
+    ><button title="Calendar" id="cal"></button>
+  </nav>
+</html>
