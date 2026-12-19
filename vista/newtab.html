@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>New Tab</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <button id="apple" aria-label="Apple menu">
+        <svg viewBox="0 0 24 24" width="19" fill="currentColor">
+          <path
+            d="M17 1q0 5-5 5 0-4 5-5M12 7C2 2 0 14 7 22c2 2 3-1 6-1s4 3 6 0l3-5c-4-1-5-7-1-8-3-4-6-2-9-1"
+          />
+        </svg>
+      </button>
+      <button id="active">Finder</button>
+      <div id="menus"></div>
+      <button id="online" aria-label="Network status">
+        <svg
+          width="20"
+          viewBox="0 0 20 16"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.4"
+        >
+          <path d="M1 5Q10 -2 19 5M4 8Q10 3 16 8M7 11Q10 9 13 11M9 14h2" />
+        </svg>
+      </button>
+      <button id="spot" aria-label="Spotlight">
+        <svg
+          width="18"
+          viewBox="0 0 20 20"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <circle cx="8" cy="8" r="6" />
+          <path d="m13 13 5 5" />
+        </svg>
+      </button>
+      <button id="control" aria-label="Control Center">
+        <svg width="18" viewBox="0 0 20 20" fill="currentColor">
+          <rect y="2" width="19" height="7" rx="4" />
+          <rect y="11" width="19" height="7" rx="4" />
+          <g fill="#18438a">
+            <circle cx="4" cy="5.5" r="2.5" />
+            <circle cx="15" cy="14.5" r="2.5" />
+          </g>
+        </svg>
+      </button>
+      <button id="clock"><span id="date"></span><time></time></button>
+    </header>
+    <div id="menu" hidden></div>
+    <aside>
+      <button id="analog" aria-label="Clock"><span id="face"></span></button
+      ><button id="mini" aria-label="Open calendar"></button>
+    </aside>
+    <div id="folders"></div>
+    <main>
+      <section id="Calendar">
+        <div class="bar"></div>
+        <div class="content">
+          <div class="row">
+            <b id="month"></b><button id="prev" title="Previous month">‹</button
+            ><button id="today">Today</button
+            ><button id="next" title="Next month">›</button>
+          </div>
+          <div id="grid"></div>
+          <button id="plan">Show reminders for this day</button>
+        </div>
+      </section>
+      <section id="Reminders">
+        <div class="bar"></div>
+        <div class="content">
+          <h2 id="progress"></h2>
+          <form id="add">
+            <input
+              required
+              maxlength="200"
+              placeholder="New reminder"
+              aria-label="New reminder"
+            /><button title="Add reminder">＋</button>
+          </form>
+          <div id="list"></div>
+        </div>
+      </section>
+      <section id="Notes">
+        <div class="bar"></div>
+        <div class="content">
+          <small id="status">Quick note</small
+          ><textarea
+            placeholder="Start typing…"
+            aria-label="Quick note"
+            maxlength="50000"
+          ></textarea>
+        </div>
+      </section>
+      <section id="Finder">
+        <div class="bar"></div>
+        <div class="content">
+          <div id="places"></div>
+          <div id="links"></div>
+          <form id="bookmark">
+            <input
+              placeholder="Name"
+              required
+              maxlength="35"
+              aria-label="Name"
+            /><input
+              type="url"
+              pattern="https?://.+"
+              placeholder="https://…"
+              required
+              aria-label="URL"
+            /><button>Add</button>
+          </form>
+        </div>
+      </section>
+      <section id="Settings">
+        <div class="bar"></div>
+        <div class="content">
+          <h2>Desktop &amp; Dock</h2>
+          <button id="theme">Change wallpaper color</button
+          ><button id="widgets">Toggle desktop widgets</button
+          ><button id="classic" hidden>Switch to Classic</button>
+          <p id="network"></p>
+          <small>Vista for BetterTab · Chrome New Tab</small>
+        </div>
+      </section>
+      <section id="Trash">
+        <div class="bar"></div>
+        <div class="content" id="deleted"></div>
+      </section>
+    </main>
+    <form id="search" action="https://www.google.com/search" hidden>
+      <span>⚲</span
+      ><input
+        type="search"
+        name="q"
+        placeholder="Search Google"
+        required
+        aria-label="Search Google"
+      />
+    </form>
+    <nav aria-label="Dock"></nav>
+  </body>
+</html>

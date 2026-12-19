@@ -2,7 +2,27 @@
 
 <h1 align="center">BetterTab</h1>
 
-<p align="center"><b>A new tab that feels like a quiet place, not another to-do list.</b></p>
+## Vista desktop
+
+![Vista desktop with a menu bar, clock, calendar, folders and Dock](assets/vista-preview.webp)
+
+Download this branch with **Code → Download ZIP** and extract it to a permanent folder. In desktop Chrome, open `chrome://extensions`, enable **Developer mode**, and click **Load unpacked**.
+
+- Choose the **vista** subfolder for the standalone dashboard. It requests no extension permissions.
+- Choose the **repository root** for both layouts and BetterTab's existing permissions. Vista opens first. Choose **Apple menu → Switch to Classic** for the original layout or the dashboard icon beside the mode switch to return. Chrome remembers the layout on this device.
+
+Open a new tab and choose **Keep it** if prompted.
+
+- Click the clock or calendar to select a date, then click **Show reminders for this day**. Press Enter to add a task. Trash holds the last 50 deleted reminders.
+- Open Notes for a quick note shared across days. Drag windows by their title bars. The red, yellow and green buttons close, minimize and zoom.
+- Open Work or Personal to add website shortcuts. Press `/` with the page focused to search Google. Press Escape to dismiss search.
+- Open Settings to change the wallpaper color or hide the widgets.
+
+Vista runs inside Chrome. The desktop folders store links, and Messages, Mail, Maps, Photos and Music open web services. Notes, reminders, shortcuts and preferences stay in local browser storage, separate from Classic and other installations.
+
+## Original BetterTab documentation
+
+The upstream downloads and updates below refer to the original project. To keep Vista, use this fork's source files for installation and updates.
 
 <p align="center">
   <a href="https://github.com/rahul-codes-insta/better-tab/releases/latest"><img src="https://img.shields.io/github/v/release/rahul-codes-insta/better-tab?label=release&color=7a86ff" alt="Latest release"></a>
